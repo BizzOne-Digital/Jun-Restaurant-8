@@ -45,7 +45,7 @@ export async function PATCH(req: Request) {
   if (!doc) {
     doc = await SiteSetting.create({
       restaurantName: "ONO Poké Bar",
-      address: "58 Marine Parade Dr #116, Etobicoke, ON M8V 4G1",
+      address: "1353 St Clair Ave W, Toronto, ON M6E 1C5",
       phone: "",
       email: "",
       openingHours: "",

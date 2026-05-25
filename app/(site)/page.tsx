@@ -109,20 +109,20 @@ export default function HomePage() {
         <div className="glass-panel grid gap-6 rounded-[1.5rem] p-5 sm:p-6 md:grid-cols-2 md:gap-8 md:rounded-[2rem] md:p-10">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.3em] text-coral-300">Visit</p>
-            <h3 className="mt-2 font-display text-2xl text-rice-50 sm:text-3xl">Find us in Etobicoke</h3>
+            <h3 className="mt-2 font-display text-2xl text-rice-50 sm:text-3xl">Find us on St. Clair</h3>
             <p className="mt-4 text-rice-200">
-              58 Marine Parade Dr #116
+              1353 St Clair Ave W
               <br />
-              Etobicoke, ON M8V 4G1
+              Toronto, ON M6E 1C5
             </p>
           </div>
           <div className="overflow-hidden rounded-2xl border border-white/10 bg-ocean-900/40">
             <iframe
-              title="ONO Poké Bar Etobicoke map"
+              title="ONO Poké Bar St. Clair map"
               className="h-56 w-full sm:h-64 md:h-full"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              src="https://www.google.com/maps?q=58+Marine+Parade+Dr+%23116+Etobicoke+ON+M8V+4G1&output=embed"
+              src="https://www.google.com/maps?q=1353+St+Clair+Ave+W+Toronto+ON+M6E+1C5&output=embed"
             />
           </div>
         </div>
